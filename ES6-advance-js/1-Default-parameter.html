@@ -1,0 +1,76 @@
+//Default parameter
+//it means not pass the value in argument when fun call
+
+//example of default parameter(means not assign any value to parameter b)
+function fun(a,b=20){
+    c = a+b;
+    console.log(c)
+}
+fun(10)//not give value to b variable.
+//return not a number (NaN)
+
+
+
+function fun1(a,b){
+    c = a+b;
+    console.log(c)
+}
+fun1(20,10)
+
+
+
+
+function fun4(a,b){
+    c = a+b;
+    console.log(c)
+}
+fun4(undefined,20)
+
+
+
+
+function fun5(a=10,b=300, c=a+b){
+    console.log(c)
+}
+fun5()
+
+
+//it's ignore default value means 10
+function total(a=10,b=300, c=a+b){
+    console.log(c)
+}
+total(100)
+//result 400 c= 100+300;
+
+function one(a=20,b=a,c=a+b){
+    console.log(c)
+}
+
+one();
+
+let start = function(a=10, b=a, c=a+b){
+    console.log(c)
+}
+start();
+
+//
+let w =10
+let sum = () => 15+w
+let calculate = function(x, y = x*sum()){
+    console.log(y)
+}
+calculate(10)
+
+//write a function to calculate the factorial of a number no=5
+
+let factorial = function(n=10){
+    let fact = 1;
+
+    for(let i=1; i<=n; i++){
+        fact = fact *i
+        <!-- console.log(fact = fact *i);to print one by one value -->
+    }
+    console.log(fact)
+}
+
+ factorial()

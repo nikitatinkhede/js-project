@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML object(element) collection</title>
+    <script>
+        function showCollection($event) {
+            event.preventDefault();
+        let ele = document.forms["myform"];
+        let formData = ""
+        for(let i=0; i<ele.length-1; i++){//give -1 to skip last value.
+            Data = Data + ele.element[i].value + "<br>"
+        }
+
+        document.getElementById("myid").innerHTML = Data;
+    }
+    </script>
+</head>
+<body>
+    <form id="myform" onsubmit="showCollection()">
+        <label for="idf">username</label>
+        <input id="idf" type="text" name="username" value="Nikita Tinkhede">
+
+        <label for="age">AGE</label>
+        <input id="age" type="number" name="Age" value="23">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" name="EMAIL" value="nikita23@gmail.com">
+        
+        <input type="submit" value="save">
+    </form>
+    <h2 id="myid"></h2>
+
+   
+</body>
+</html>

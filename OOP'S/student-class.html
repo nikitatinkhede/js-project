@@ -1,0 +1,40 @@
+//this type of class using before ES6 in js.
+//creating class using constructor function in js.
+
+function Student(){
+    this.author = "john"
+    this.bookName = "Alone Man"
+
+    this.get = function(){
+        //console.log( this.author + " " + this.bookName ) 
+        return this.author + " " + this.bookName
+    }
+}//end of class
+
+let e1 = new Student()
+// e1.get() 
+let res = e1.get()
+console.log(res)
+
+console.log(`the name of author is: ${e1.author}`) //can get single property
+console.log(e1.author)
+    
+     
+        
+//creating parameterized constructor
+
+//when constructor function is accept the parameter then its called as parameterized constructor function.
+
+//parameterized constructor function is used to initialize the data properties of the class. in parameter of class.
+function Show(name, age){
+    this.name = name
+    this.age= age
+
+    this.get1 = function(){
+        //console.log( this.author + " " + this.bookName ) 
+        return this.name + " " + this.age
+    }
+}
+let s1 = new Show("John", 123) //parameterized constructor function
+let res1 = s1.get1()
+console.log(res1)

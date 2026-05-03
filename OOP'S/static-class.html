@@ -1,0 +1,15 @@
+//in ES6 the static method id define by Static keyword.
+//it means its common obj which declare inside static method.
+//the static method method is invock by class name only 
+//not belongs to obj, so we can declare it before creating obj.
+
+class Car{
+    constructor(spd, clr){
+        this.speed = spd,
+        this.color = clr;
+    }
+    static Car(){}
+}
+
+let e1 = new Car(0,"yellow")
+console.log(e1) // 0

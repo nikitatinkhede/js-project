@@ -1,0 +1,61 @@
+class Sub{
+    constructor(name,rollNo, age, brach){
+        this.name =  name;
+        this.rollNo = rollNo;
+        this.age = age,
+        this.branch = brach
+    }
+
+    get(){
+        console.log(`${this.name} and ${this["age"]}`)
+    }
+
+
+    static getDetails(){
+        console.log("this is static method")
+        console.log(`${this.name}`)//this is inside the class
+    }
+
+      show(){
+        console.log(`this is Sub`)
+    }
+}//end of class
+
+Sub.getDetails();
+//call the static method before creating obj bec static method not depend on onj
+//it is belongs to class . call it with class name
+
+
+class Manager extends Sub{
+    constructor(name,rollNo,inse){
+        super(name,rollNo)
+        this.incentive = inse;
+    }
+
+    insen(){
+        <!-- return this.insentive; -->
+        console.log(`${this.incentive}`)
+    }
+
+    show(){
+        console.log(`this is manager`)
+        //overriding the method 
+        super.show();
+    }
+}
+
+class Sum extends Sub{
+    
+}
+
+obj1 = new Sub("savi",23,19,"mca")
+obj1.get()
+
+<!-- obj2 = new Sub("nikita",20,22,"bca") -->
+<!-- obj2.get() -->
+
+m1 = new Manager("sani",20,25,8000)
+m1.get();
+m1.insen();
+
+m1.show()

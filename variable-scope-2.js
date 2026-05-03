@@ -1,0 +1,1 @@
+//global scope and local scope(function)

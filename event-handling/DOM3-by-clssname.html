@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom by class name</title>
+    <!-- <script>
+    //   function showContent(){
+    //     let arrDocEle = document.getElementsByClassName("c1");
+    //     document.write("<ol>")
+    //     for(i=0; i<=arrDocEle.length; i++){
+    //         console.log(`${arrDocEle[i].innerHTML}`)//debugging
+    //         document.write(`<li>${arrDocEle[i].innerHTML}</li>`)
+    //     }
+    //     document.write("</ol>")
+    //   }
+    </script> -->
+
+</head>
+
+<body>
+    <h1 class="c1">this is heading 1</h1>
+    <h3 class="c1">this is heading 3</h3>
+    <p>this is paragraph 1</p>
+    <p class="c1">this is paragraph 2</p>
+    <div class="c1">this is div</div>
+
+    <!-- <button onclick="showContent()">show list</button> -->
+    <button onclick="arrContent()">click</button>
+    <div id="myid"></div>
+
+    <script>
+        let eleArr = document.getElementsByClassName("c1");
+        let eleDocumentArr = document.getElementById("myid");
+        let data = ""
+
+        document.write(`<ul>`)
+        for (i = 0; i < eleArr.length; i++) {
+            data = data + (`<li>${eleArr[i].innerHTML}</li>`);
+        }
+        document.write(`</ul>`)
+
+        eleDocumentArr.innerHTML = data
+    </script>
+
+
+    <!-- <script>
+        let eleArr = document.getElementsByClassName("c1");
+        let eleDocumentArr = document.getElementById("myid");
+        let data = ""
+
+        document.write(`<ul>`)
+        for (i = 0; i < eleArr.length; i++) {
+            data = data + (`<li>${eleArr[i].innerHTML}</li>`);
+        }
+        document.write(`</ul>`)
+
+        document.getElementById("myid").innerHTML = data
+    </script> -->
+
+    <!-- <script>
+        let eleArr = document.getElementsByClassName("c1");
+        document.write(`<ul>`)
+        for (i = 0; i<eleArr.length; i++) {
+            document.write(`<li>${eleArr[i].innerHTML}</li>`);
+        }
+        document.write(`</ul>`)
+        document.getElementById("myid").innerHTML = eleArr.innerHTML;
+    </script> -->
+
+
+</body>
+
+</html>

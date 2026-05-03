@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function confirmValue(){
+            let status = window.confirm("click ok button to confirm")
+            if(status){
+                console.log("value accepted")
+            }else{
+                console.log("value rejected")
+            }
+        }
+    </script>
+</head>
+<body>
+    <input type="text" placeholder="pls enter any name">
+    <button onclick="confirmValue()">OK</button>
+</body>
+</html>

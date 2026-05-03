@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+  <h2 id="hey"></h2>
+  <script>
+    async function fetchAndShow() {
+    try {
+      let response = await fetch('https://jsonplaceholder.typicode.com/users/1');
+      let user = await response.json();
+      
+      let hey = document.getElementById("hey")
+      hey.innerHTML=`
+        <p>Name: ${user.name}</p>
+        <p>Email: ${user.email}</p>
+        <p>Company: ${user.company.name}</p>
+      `;
+      // // Display data on the page
+      // document.body.innerHTML = `
+      //   <h2>Name: ${user.name}</h2>
+      //   <p>Email: ${user.email}</p>
+      //   <p>Company: ${user.company.name}</p>
+      // `;
+    } catch (error) {
+      console.error('Error:', error);
+    }
+  }
+  
+  fetchAndShow();
+  
+  </script>
+</body>
+</html>

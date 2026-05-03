@@ -1,0 +1,15 @@
+//Rest parameter is introduce in ES6
+//rest parameter works like array inside function and add it last.
+//the rest of the argument is goes in rest of parameter.
+
+//defining the function with rest parameter
+function myfunction(x,y,...z){
+    console.log("x:", x )
+    console.log("y:", y )
+    console.log("z:", z.length )
+    console.log(`z=${z}`)
+    for(let i=z.length; i>=0; i--){//inreverse order
+        console.log(z[i])
+    }
+}
+myfunction(10,20,"nikita",true,12)

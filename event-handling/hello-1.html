@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="one.js"></script>
+    <title>Inline JS Demo</title>
+    <!-- <script>
+        function alertbox(){
+            window.alert("are you sure to click OK!")
+        }
+    </script> -->
+    <script>
+        function result(){
+            let res = add(3,4);
+            document.write("<h3>Addition is = "+res +"</h3>");
+        }
+    </script>
+</head>
+<body>
+    <!-- <button onclick="alertbox()">click me</button>//internal js when have same code
+    <button onclick="alertbox()">save</button>
+    <button onclick="alertbox()">select</button> -->
+    <button onclick="window.alert('this is code')">click here</button>
+    <!--advantage = simple and small code in one-line.-->
+    <!-- drawback = reusable -->
+     <script>
+        let res = add(3,4);
+        document.write("<h3>Addition is = "+res +"</h3>");
+     </script>
+     <button onclick="result()">click me</button>
+</body>
+</html>
+    
+    
+    
+    
+    
+    
+  

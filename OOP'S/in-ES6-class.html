@@ -1,0 +1,23 @@
+//creating class in js after ES6.
+//the ES6 introduce keyword class to creating the class.
+//the constructor method is used define and initialize the properties of object
+//the class can have multiple method without using function keyword. 
+
+class Car{
+    constructor(name,year,brand){
+        this.name=name;
+        this.year=year;
+        this.brand=brand;
+    }
+        get(){
+            console.log(`${this.name}, ${this.year}, ${this.brand}`)
+        }
+    
+}//end of class
+
+let es1 = new Car("Toyota",2018,"Toyota");
+es1.get()
+
+
+//we can have only one constructor either without or with parameter
+

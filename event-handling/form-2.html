@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>validate form</h2>
+
+    <input id="numb" >
+
+    <button onclick="validate()">submit</button>
+
+    <p id="demo"></p>
+
+    <script>
+        function validate() {
+            let x = document.getElementById("numb").value
+            let text;
+            if(isNaN(x) || x<1 || x>10) {
+                text = "Please enter a number between 1 and 10";
+            }else{
+                text = "valid"
+            }
+
+            document.getElementById("demo").innerHTML = text;
+        }
+    </script>
+</body>
+</html>

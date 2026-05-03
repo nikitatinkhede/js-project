@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM with object</title>
+</head>
+<body>
+    <h1>the dom is use with object</h1>
+    <h2>to printing any name or no anything</h2>
+    <p id="demo"></p>
+
+    <script>
+        // create object
+        let obj={
+            name:"john",
+            age:25,
+            address:{
+                plotNo :"27",
+                street:"main street",
+                city:"delhi"
+                
+            }
+        }
+
+        document.getElementById("demo").innerHTML = `student name is ${obj["name"]} and address is ${obj.address.city} `
+    </script>
+</body>
+</html>

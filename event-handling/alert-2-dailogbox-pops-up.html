@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function checkValue(){
+            alert("you clicked button")//if don't give object (window), it will take automatically.
+        }
+        function currentValue(){
+            window.alert("click ok button to proceed")
+        }
+        function currentVal(){
+            text = "this is new text to print";
+            document.getElementById("para").innerHTML = text;
+        }
+    </script>
+</head>
+<body>
+    <button onclick="checkValue()">save</button>
+    <br>
+    <button onclick="currentValue()">book now</button>
+    <br>
+    <p id="para" onclick="currentVal()">this will show new text</p>
+</body>
+</html>

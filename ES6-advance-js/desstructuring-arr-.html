@@ -1,0 +1,46 @@
+<!-- //desStructuring assignment is introduced in ES6 it make easy to assign array values and obj properties to distinct variable. -->
+
+let arr = [10,20,30,40,50]
+let [a,b,c,d,e] = arr
+console.log(a)
+console.log("a:", a,"b:",b ,"c:",c)
+
+
+
+//use spread operator in desStructuring.
+let [x,y,z,...arr1] = arr
+console.log(...arr1)
+console.log(`x:${x} , y:${y} , z:${z}`)
+
+
+
+//desStructuring with array
+let ar1 = [10, "nikita", true, 12, 45] 
+let [no, nma, t,s,i] = ar1
+console.log(t)
+
+
+
+//rest parameter with desStructuring
+let ar11 = [10,20,30,40,50]
+let [a1,b1,...ar2] = ar11
+console.log(...ar2)
+
+//default parameter with desStructuring
+let get = [10,20,40]//will take 40 value original
+
+let [l,r, w=30] = get
+console.log(w)
+
+//swapping elements
+sn = 12;
+ns = 44;
+
+[sn,ns] = [ns,sn]
+
+console.log(sn);
+console.log(ns);
+
+//skip item
+let week = [10,20,30,40]
+let [w1,w2,,w3] = week

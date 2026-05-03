@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prompt demo</title>
+    <script>
+      function enterValue(){
+        var value = window.prompt("Enter your name");
+        // console.log(value)
+        document.write(`the value of prompt is ${value}`)
+        if(value){
+            console.log("accept")
+        }else{
+            console.log("rejected")
+        }
+      }
+       
+    </script>
+</head>
+<!-- it has one input text box,and has two buttons and user text message. -->
+<!-- when the dailog box pops up, the user have to click ok button  or cancel t proceed -->
+ <!-- when click "ok" button it return input value and if click cancel button the box return "null" -->
+<body>
+    <button onclick="enterValue()">ok</button>
+    <script>
+
+    </script>
+</body>
+</html>

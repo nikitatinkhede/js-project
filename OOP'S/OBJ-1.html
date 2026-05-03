@@ -1,0 +1,63 @@
+<!-- object is a real worls enties which has well define structure and attributes -->
+
+//create object with collection of properties.
+let obj = {
+    "user name" : "nikita",
+    age: "23",
+    email: "nikita@gmail.com",
+    phone: "1234567890",
+}
+console.log(obj)
+
+console.log(obj["user name"])
+
+//modify the age
+ obj.age = 25
+
+
+//adding new property 
+obj.address = "xyz,Mumbai"
+console.log(obj)
+
+
+//delete property
+delete obj.email
+
+
+console.log(obj)
+
+//Accessing properties of object literals.
+//some way to access
+console.log(obj.phone)
+
+console.log("the age is:", obj.age)
+console.log("the age is:", obj["age"])
+
+console.log(`the email id : ${obj.email}`)
+console.log(`the email id : ${obj["email"]}`)
+
+
+//iteration over object with the help of for...in loop.
+let obj1= {
+    name : "nikita",
+    age:22,
+    phone1:1234123456
+}
+for(let value in obj1){
+    <!-- console.log(value); -->
+    <!-- console.log(obj1[value]); -->
+
+    <!-- console.log(value + " : " + obj1[value]); -->
+
+    <!-- sal = "$" + obj1[value] -->
+
+    console.log(`${value} : ${obj1[value]}`) 
+}
+
+let some = "this is name method"
+let some1 = some.split('',3) 
+<!-- console.log(some1) -->
+
+for(let word of some1){
+    console.log(word)
+}

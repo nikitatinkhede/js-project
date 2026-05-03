@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validation</title>
+    <script>
+        function validation(){
+            let x = document.forms["myForm"]["fname"].value;
+            let text;
+            // (x == "") ? text = "Please fill in this field" : text = "";
+            if(isNaN(x) || x < 1 || x > 10){
+                alert("this is not valid")
+                return false;
+            }else{
+                text = "this is ok ";
+            }
+
+            document.getElementById("demo").innerHTML = text
+        }
+    </script>
+</head>
+<body>
+    <h2>this is validation of form</h2>
+
+    <form name="myForm" action="" method="post" onsubmit="return validation()">
+        Name : <input  name="fname" type="text">
+        <button type="submit">submit </button> 
+    </form>
+
+    <p id="demo"></p>
+</body>
+</body>
+</html>

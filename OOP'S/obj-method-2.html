@@ -1,0 +1,66 @@
+//define global function
+
+let obj = {
+    "user name" : "nikita",
+    age: "23",
+    email: "nikita@gmail.com",
+    phone: "1234567890",
+}
+
+function showDetails(){
+    console.log(`age:${obj.age} \t email:${obj.email}\t phone:${obj.phone}`);
+}
+
+//creating method property in obj object literals.
+obj.print = showDetails;
+
+//calling method of object literals
+obj.print();
+
+
+
+//define local function
+
+let detail = {
+    name: "savi",
+    surname:"thinkhede",
+    age:"23",
+
+    fullname : function(){
+        console.log(`${this.name} ${this.surname}`);
+    }//anonymous function
+}
+detail.fullname();//print result
+detail.fullname;//print function defination
+
+//this keyword use globally it referes to browser window and node.js.
+console.log(this)//this give{}
+console.log(this.model)//this give undefined
+
+//global
+
+let opp1 = {
+    name:"sani",
+    age:23,
+    "roll no":123
+}
+
+let start = function(){
+    console.log(`the name is ${opp1.name} and rollno is ${opp1["roll no"]}`)
+}
+opp1.prt=start;
+opp1.prt();
+
+//local
+let op = {
+    empName :"nirabh",
+    empAge: 25,
+    empId: 123,
+
+    strr : function(){
+        console.log(`the name is ${this.empName} and rollno is ${this.empId}`)
+    }
+}
+
+op.strr();
+

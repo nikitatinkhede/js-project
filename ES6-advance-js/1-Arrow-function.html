@@ -1,0 +1,93 @@
+//Arrow function is a function in which introduce in ES6 2015.
+//it allow us to write the inline function.
+//and if have one parameter the () is optional and {} are optional if have one statement.
+//and in arrow function no need to write return keyword
+
+//normal arrow function
+let fun = (name) =>{
+    console.log(`the student name is: ${name}`)
+}
+fun("savi")
+
+//inline arrow function
+let fun2 = a => a //inline with single parameter and statement.
+
+let ret = fun2(10);
+console.log(ret)
+
+let greeting = name => "hello " + name
+console.log(greeting("savi"))
+
+
+//can pass arrow function as argument to another function.
+
+let fun3 = (a,b) => a+b;
+let ret1 = fun3(10,30);
+console.log(ret1)
+
+function pass(operation){
+    let sum = operation(10,40)
+    console.log(sum)
+}
+pass((a,b) => a+b)
+pass((c,d) => c-d)
+
+
+
+//can pass anonymous function as argument in another function
+let start = function(a,b){
+    sum1 = a-b;
+    console.log(sum1)
+}
+start(100,200)
+
+function print(a,b){
+    console.log(sum1)
+}
+print(start)
+
+//with the arithmatic operator.
+let x = 20
+console.log(
+    "the value is :", x + " " +("marks nikita got")
+)
+
+
+let greet1 = (name) => "hello "+ name
+
+console.log(greet1("nikita"))
+
+function oop(opt){
+    console.log(opt(2,3,4))
+
+} 
+oop((a,b,c) => a+b+c)
+
+function person(){
+    this.name="nikita",
+    this.age= 23
+
+    this.start = function(){
+        console.log(this.name)
+    } 
+
+    let greet = () =>{
+        console.log("hello " + this.name + " " + this.age)
+    }
+
+    greet();
+}
+
+let re = new person()
+re.start()
+
+//find squre root of 25 by function
+
+//method
+let sqrt = Math.sqrt(25)
+console.log(sqrt)
+
+//with arrow function in one line
+let calculateSqrt = (num=25) => Math.sqrt(num)
+let rel = calculateSqrt();
+console.log(rel)

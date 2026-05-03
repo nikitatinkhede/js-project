@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function promptValue(){
+            let city = window.prompt("enter the city name:");
+            // console.log(city);
+            document.write(`the name of city is ${city}`);
+            if(city){
+                // console.log("accept");
+                alert("we accepted your city")
+            }else{
+                // console.log("reject");
+                alert("you are not give the city name")
+            }
+        }
+    </script>
+</head>
+<body>
+     <button onclick="promptValue()">select</button>
+</body>
+</html>

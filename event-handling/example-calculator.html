@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        button.hover{
+        
+        }
+
+    </style>
+    <script>
+        function addition(){
+        let noFirst = document.getElementById("n1");
+        let noSecond = document.getElementById("n2");
+        
+        // let c =  document.getElementById("n1").value +  document.getElementById("n2").value;
+        // let a = noFirst.value;
+        // let b = noSecond.value;
+        // let c = a+b;
+
+        let c = parseFloat(noFirst.value) + parseFloat(noSecond.value);
+
+        document.getElementById("result").innerHTML = c;
+        }
+       
+
+
+    </script>
+</head>
+<body>
+    <!-- <div>
+        <input type="number" placeholder="enter 1st no" id="n1">
+    </div>
+
+    <div>
+        <input type="number" placeholder="enter 2nd no" id="n2">
+    </div>
+
+    <div>
+        <button onclick="addition()">Add</button>
+    </div>
+
+    <div>
+        <h2 id="result"></h2>
+    </div> -->
+
+    <!-- //this keyword works as event handler -->
+    <h2>this is a calculator</h2> 
+
+    <button onclick="this.style.color='red'">this is a button click and the color will be change</button>
+</body>
+</html>

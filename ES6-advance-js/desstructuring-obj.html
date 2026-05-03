@@ -1,0 +1,37 @@
+//desStructuring with object
+
+let obj = {
+    name: 'John',
+    age: 30,
+    occupation: 'Developer',
+    email : "John@gmail.com"
+}
+
+let {name,age,occupation,email} = obj
+console.log(name)
+
+
+let obj1 = {
+    car : "honda",
+    year: "2002",
+    color: "white"
+}
+
+let {car , year:year1, color, price = '10Lac'} = obj1
+console.log(price)
+
+
+//nested desStructuring object
+
+let emp = {
+    empId : 12,
+    age : 26,
+    address : {
+        street : "No1",
+        lane: "hanuman mandir",
+        city : "ngp"
+    }
+}
+
+let {empId, address: {street,city}} = emp
+console.log(street)

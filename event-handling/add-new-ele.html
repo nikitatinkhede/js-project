@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding new element</title>
+</head>
+<body>
+    <div id="root">
+        <p id="p1">this is para 1</p>
+        <p id="p2">this is para 2</p>
+        <p id="p3">this is para 3</p>
+
+    </div>
+    <button onclick="fun()">remove</button>
+    
+    <script>
+
+        let para = document.createElement("p");
+        let txt = document.createTextNode("this is h2 element of HTML")
+        para.appendChild(txt)
+
+        let mainDiv = getElementById("root")
+        mainDiv.appendChild(para)
+
+
+       
+
+        // let para = document.createElement("p");
+        // let ele = document.createTextNode("this is para 3 insert before para1")
+        // para.appendChild(ele);
+
+        // let div= document.getElementById("root");
+        // let pp = document.getElementById("p1");
+        // div.insertBefore(para,pp)
+
+        // remove
+        function fun(){
+            let rem = document.getElementById("p2");
+            rem.remove();
+        }
+
+
+
+        let parent = document.getElementById("root");
+        let child = document.getElementById("p1");
+        parent.removeChild(child);
+
+
+
+
+    </script>
+</body>
+</html>

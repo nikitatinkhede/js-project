@@ -1,0 +1,83 @@
+//the spread operator is introduce in ES6.
+//spread operator is used to unpacked elements of an iterable object like array ,string, map,set etc
+//it is used before an iterable obj and merge with another array or object.
+
+let arr = [10,20,30,40]
+console.log(...arr)
+
+
+//merge one array with another array
+let arr1 = [10,20,30]
+let arr2 = [...arr1,40,50,60]
+console.log(...arr2)
+
+
+//spread operator with object
+let obj = {
+    name:"nikita",
+    age:"23",
+    number:"1234123412"
+} 
+let obj1 = {
+    x:1,
+    y:20,
+    ...obj
+} 
+
+<!-- let obj1 = {...obj}another way -->
+
+ console.log(obj1) 
+
+
+
+
+//spread operator with function parameter
+let fun1 = [10,20,30,40,50,60,70]
+
+function fun(num1,num2,num3){
+     console.log(num1)
+      <!-- console.log(num1 + num2 + num3) -->
+}
+fun(...fun1)  
+
+
+
+let arry =[10,20,30]
+let arry1 =[arry[0],arry[1], arry[2],40,50,60]
+console.log(arry1)
+
+
+//clone two array
+
+let arr11 = ["nikita", "savi", "sani"]
+console.log(...arr11)
+
+let arr22 = [...arr11]
+console.log(...arr22)
+
+arr11.push(4)
+console.log(...arr11)
+console.log(...arr22)
+
+let frt = {
+    name:"nikita",
+    age:23 ,
+    education:{
+        degree:"btech",
+        branch:"cse",
+        college:"nit"
+    }
+}
+
+let frt1 = {
+    name:"savi",
+    age:17 ,
+    education1:{
+        degree:"Mtech",
+        branch:"cse",
+        college:"vnit"
+    }
+}
+
+let frt1 = {...frt}
+<!-- console.log(frt1) -->

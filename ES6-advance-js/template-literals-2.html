@@ -1,0 +1,34 @@
+//the template literals are strings is use to print string as it is 
+//and can embedded the variable directly
+//and advantage is to write a multiline string as it is.
+
+let number1 =100
+let number2 =200
+
+// embed expression within template literal 
+let rel = `the result of num ${number1} and num ${number2} is ${number1 + number2}`
+
+console.log(rel)
+
+let string = "hi my name is \"nikita\""
+console.log(string)
+
+//multiline string using template literals
+
+let str = ` my name is nikita
+            the no is ${number1}
+            and no ${number2}
+            sum is ${number1 + number2}`    
+            console.log(str)
+
+            
+let arry =[10,20,30]
+let arry1 =[...arry,40,50,60]
+console.log(`${arry1}`)
+
+
+let str = "this is my name"
+
+for(let s of str){
+    console.log(s)
+}

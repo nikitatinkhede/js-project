@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> getElementById() and innerHTML</title>
+    <script>
+        function onMagic(){
+            let p2ele = document.getElementById("p2");
+            p2ele.innerHTML = document.getElementById("p1").innerHTML + "This text come from para1";
+            p2ele.style.color="pink";
+            p2ele.style.backgroundColor="black";
+        }
+    </script>
+</head>
+<body>
+    <p id="p1">this is paragraph 1</p>
+    <p id="p2"></p>
+    <button onclick="onMagic()">click</button>
+    <h1 id="myid">this is heading one</h1>
+
+    <!-- <script>
+        //shortcut way
+        document.getElementById("p2").innerHTML =  "this text come from p1 tag " + document.getElementById("p1").innerHTML
+        // let pele = document.getElementById("p2");
+        // pele.innerHTML = "this text come from p1 tag " + document.getElementById("p1").innerHTML
+        document.getElementById("myid").innerHTML = "hello worls!";
+    </script> -->
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards</title>
+</head>
+
+<style>
+    /* .cardContainer{
+        background-color: blanchedalmond;
+        border: 1px solid red;
+        display: flex;
+    } */
+
+    /* .card{
+        background-color: black;
+        color: white;
+        width: 100px;
+        height: 100px;
+        text-align: center;
+        padding: 30px;
+        justify-content: center;
+        margin: 10px;
+        /* top: 20px; */
+   /* } */ 
+</style>
+<body>
+    <input type="text" id="searchInput" placeholder="enter the card">
+
+    <div id="cardContainer">
+        <div class="card">red</div>
+        <div class="card">pink</div>
+        <div class="card">purple</div>
+        <div class="card">blue</div>
+        <div class="card">white</div>
+
+    </div>
+    <script>
+        const searchInput = document.getElementById('searchInput')
+        const cards = document.querySelectorAll('.card')
+
+        searchInput.addEventListener('input', function () {
+            const searchItem = this.value.toLowerCase()
+
+            cards.forEach(card =>{
+                const cardText = card.textContent.toLowerCase()
+                if(cardText.includes(searchItem)){
+                    card.style.display = 'block';
+                }else{
+                    card.style.diplay = 'none';
+
+                }
+                        })
+        })
+
+    </script>
+</body>
+</html>

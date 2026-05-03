@@ -1,0 +1,47 @@
+//operations on object properties.
+
+let obj ={
+    studentName : "Nikita Tinkhede",
+    age: "23",
+    rollNo: "13" 
+}
+
+//adding new property
+obj.phone = "1234123412"
+console.log(obj.phone)
+<!-- obj["phone"] = "1234123412" -->
+<!--console.log(obj["phone"]) -->
+
+
+//checking the property whether it exsist or not
+//it return the result in boolean form (t,f)
+
+console.log("the property is ","studentName" in obj)//true
+console.log("city" in obj)//false
+
+
+//deleting the property
+delete obj.rollNo
+console.log('rollNo' in obj)//return 
+
+let x = "age",  z = "rollNo"
+console.log(`savi's age is ${obj[x]} and the rollno is ${obj[z]}`)
+
+
+let color = {
+    color1 : "red",
+    color2 : "yellow",
+    color3 : "pink",
+    color4 : "purple",
+    car :{
+        car1 : "honda",
+        car2 : "suzuki",
+        car3 : "BMW"
+    }
+}
+console.log(color.car.car1)
+console.log(color.car["car1"])
+console.log(color["car"]["car1"])
+console.log(color["car"].car1)
+
+

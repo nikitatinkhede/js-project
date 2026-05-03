@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function getContent(){
+            let eleArr = document.querySelectorAll("p.para");
+            document.getElementById("myid").innerHTML = eleArr[1].innerHTML;
+        }
+    </script>
+</head>
+<body>
+    <p>this is para 1</p>
+    <p class="para">this is para 2</p>
+    <p class="para">this is para 3</p>
+    <p>this is para 4</p>
+    <button onclick="getContent()">click</button>
+    <h2 id="myid"></h2>
+    <!-- <script>
+        let eleArr =document.querySelectorAll("p.para")
+        // let eleObj = document.getElementById("myId")
+        // eleObj.innerHTML = eleArr[0].innerHTML
+        document.getElementById("myid").innerHTML= eleArr[0].innerHTML
+    </script> -->
+    
+
+</body>
+</html>
